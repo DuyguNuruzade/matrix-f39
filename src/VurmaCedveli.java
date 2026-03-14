@@ -5,6 +5,7 @@ public class VurmaCedveli {
                 System.out.print(j + "*" + i + "=" + (i * j) + "\t\t");
             }
             System.out.println();
+            System.out.println();
         }
     }
 }
